@@ -8,7 +8,7 @@
   <a href="https://github.com/swasthiushetty-rgb" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="mailto:swasthis88@gmail.com">
+  <a href="mailto:swasthiushetty@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
@@ -24,7 +24,7 @@
 - 👯 Looking to collaborate on Web Development and Full-Stack Applications
 - 🤝 Interested in improving my skills in Backend Development, Cloud and AI/ML
 - 💬 Ask me about **HTML, CSS, JavaScript, React, PHP, MySQL and Python**
-- 📫 Reach me at **swasthis88@gmail.com**
+- 📫 Reach me at **swasthiushetty@gmail.com**
 - ⚡ Fun fact: I love transforming creative ideas into real-world applications!
 
 ### 🚀 My Projects
