@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Swasthi</h1>
 <h3 align="center">MCA Student | Aspiring Full-Stack Developer | Tech Enthusiast</h3>
 
@@ -30,17 +29,23 @@
 
 ### 🚀 My Projects
 
-1. **[FRESHORA – Online Food Ordering Website](https://github.com/swasthiushetty-rgb/Freshora)**
-   - Premium online fresh-food ordering platform.
+**1. FRESHORA – Online Food Ordering Website**
 
-2. **Restaurant Booking App**
-   - Restaurant exploration and table booking application.
+- Premium online fresh-food ordering platform.
+- 🌐 **Live Website:** [Visit FRESHORA](https://freshora-eta.vercel.app/)
+- 💻 **GitHub Repository:** [View Source Code](https://github.com/swasthiushetty-rgb/Freshora)
 
-3. **ERMS – Employee Record Management System**
-   - Employee management system using PHP and MySQL.
+**2. Restaurant Booking App**
 
-4. **NEUROVIA – Neurology Screening Kiosk**
-   - Android-based cognitive screening project using MongoDB. *(In Progress)*
+- Restaurant exploration and table booking application.
+
+**3. ERMS – Employee Record Management System**
+
+- Employee management system using PHP and MySQL.
+
+**4. NEUROVIA – Neurology Screening Kiosk**
+
+- Android-based cognitive screening project using MongoDB. *(In Progress)*
 
 ### 🌐 My Portfolio
 
